@@ -1,0 +1,15 @@
+# Uploaded event images (can be large)
+uploads/
+
+# PHP environment and secrets
+backend/config.php
+backend/background_tasks.log
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
